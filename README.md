@@ -32,4 +32,4 @@ Lifecycle state is managed in this repository, not inside an addon's own `addon.
 
 ## Credits
 
-This fork is maintained by Dark Dante (yacketrj - Project Arrakis).
+This fork is maintained by [Dark Dante (yacketrj - Project Arrakis)](https://github.com/yacketrj).
